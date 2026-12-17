@@ -1,4 +1,4 @@
-USE scan_tracker_crud_test;
+USE scan_tracker_setup_test;
 
 ## Insert a temporary document
 INSERT INTO documents (document_id, request_id, document_name)
